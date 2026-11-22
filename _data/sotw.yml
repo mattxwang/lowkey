@@ -3612,3 +3612,19 @@
   genre: "dance"
   year: 2026
   blurb: Absolutely loving this album! Feels even more vibe-y in the context of the tracklist. Tracy's vocals fit like a glove!
+- title: "Thin Ice"
+  artists:
+    - "Megan Thee Stallion"
+  album: "Tina Tuesday Freestyles"
+  album_art: "ttf.jpg"
+  genre: "rap"
+  year: 2026
+  blurb: Megan absolutely in her pocket; the rhyme scheme transitions are buttery smooth.
+- title: "Dumb Feeling"
+  artists:
+    - "Mei Semones"
+  album: "Animaru"
+  album_art: "animaru.jpg"
+  genre: "jazz pop"
+  year: 2025
+  blurb: So whimsical and pristine and joyous and fun.
