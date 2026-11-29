@@ -1,0 +1,579 @@
+---
+title: 'My Music in 2024, A (Very Late) Glance'
+date: 2026-11-28 12:34:50 Z
+categories:
+- entertainment
+author: 'an absolutely exhausted matt'
+layout: post
+---
+
+I didn't get to do this post at the end of 2024. Long story short, it --- and the end of 2022 --- have been some of the most challenging periods of my life so far. 2025 wasn't that much better, and yet, here we are.
+
+Things haven't really gotten better, but I think I owe it to myself to see this post through. 2024 was also such a great year in music, and I couldn't do it justice without giving it the reflection it deserves. I'll do a shorter version (skipping some categories) but will focus on what I think is the "meat" of the show.
+
+So, here we go!
+
+(continuing on from [My Music in 2023, A Glance]({% link _posts/2023-12-31-a-year-of-music-2023.markdown %}); [My Music in 2022, A Glance]({% link _posts/2022-12-31-a-year-of-music-2022.markdown %}); [My Music in 2021, A Glance]({% link _posts/2021-12-26-a-year-of-music-2021.markdown %}); [My Music in 2020, A Glance]({% link _posts/2020-12-19-a-year-of-music-2020.markdown %}); [My Music in 2019, A Glance]({% link _posts/2019-12-16-a-year-of-music-2019.markdown %}))
+
+## Table of Contents
+
+- Table of Contents
+{:toc}
+
+## Albums of the Year (7)
+
+<div class="row" markdown="0">
+  <div class="col-4" markdown="span">
+    ![brat album cover]({{site.baseurl}}/img/albums/brat.jpg)
+  </div>
+  <div class="col-8" markdown="0">
+    <h3 class="no-margin"><em>BRAT</em> by Charli XCX</h3>
+    <p>
+      Brat summer was an era.
+    </p>
+    <details>
+      <summary markdown="span">a few more thoughts...</summary>
+      <p>
+        It's rare for any album to have this much pop culture impact; it's even rarer for the album to also genuinely push the envelope of the genre itself. Brat is the culmination of almost a decade of innovation from Charli, A.G. Cook, and the PC Music crew. I'm so impressed with the vibe.
+      </p>
+      <p>
+        This also feels personal to me: I've been listening to Charli for a decade! I still remember the buzz around Vroom Vroom and Pop 2, being (already) greatly impressed by Charli, and mourning Sophie. I'm just glad to have been here for the ride.
+      </p>
+    </details>
+    <p>
+      Faves: <em>360; Von dutch; Rewind; Girl, so confusing; Apple; Mean girls; 365</em>
+    </p>
+  </div>
+</div>
+
+<div class="row" markdown="0">
+  <div class="col-4" markdown="span">
+    ![charm album cover]({{site.baseurl}}/img/albums/charm.jpg)
+  </div>
+  <div class="col-8" markdown="0">
+    <h3 class="no-margin"><em>Charm</em> by Clairo</h3>
+    <p>
+      Easily my AOTY.
+    </p>
+    <details>
+      <summary markdown="span">a few more thoughts...</summary>
+      <p>
+        I can't understate how blown away I was by this album. Clairo and Leon Michels are an absolutely amazing production duo; the jazz &amp; soul influence that Michels brings is unmissable and executed so, so well. I'm especially impressed by how balanced the album feels. The instrumentation is warm and lively, but balances the stage perfectly with Claire's soft vocals - neither overpowering the other, which lets them both steal the show. It was also just so nonchalant and fun! I can't recommend this album enough and am devilishly excited for her next work (as well as an ongoing Leon Michels collab)!
+      </p>
+    </details>
+    <p>
+      Faves: <em>Sexy to Someone; Second Nature; Slow Dance; Terrapin; Juna; Add Up My Love</em>
+    </p>
+  </div>
+</div>
+
+<div class="row" markdown="0">
+  <div class="col-4" markdown="span">
+    ![don't forget me album cover]({{site.baseurl}}/img/albums/dont-forget.jpg)
+  </div>
+  <div class="col-8" markdown="0">
+    <h3 class="no-margin"><em>Don't Forget Me</em> by Maggie Rogers</h3>
+    <p>
+      Maggie still stands out as her sound matures.
+    </p>
+    <details>
+      <summary markdown="span">a few more thoughts...</summary>
+      <p markdown="span">
+        Like many others, I've been following Maggie since her viral Alaska moment. What drew me to Maggie at the time was the raw emotion in her voice, her tender lyricism, and an ineffable power in her music. Eight years later, Maggie is a completely different person, with stories that signal experience, love, and pain. Yet, the delicate balance of power and tenderness is still there. The rock guitars and country-adjacent twangs suit her well, the songs are still intimate (even if not all about her), and the album just comes together wonderfully despite its sonically-diverse landscape. I don't think I'll forget Maggie anytime soon.
+      </p>
+    </details>
+    <p>
+      Faves: <em>It Was Coming All Along; Drunk; So Sick Of Dreaming; The Kill; If Now Was Then; Don't Forget Me</em>
+    </p>
+  </div>
+</div>
+
+<div class="row" markdown="0">
+  <div class="col-4" markdown="span">
+    ![gnx album cover]({{site.baseurl}}/img/albums/gnx.jpeg)
+  </div>
+  <div class="col-8" markdown="0">
+    <h3 class="no-margin"><em>GNX</em> by Kendrick Lamar</h3>
+    <p>
+      A victory lap beyond measure.
+    </p>
+    <details>
+      <summary markdown="span">a few more thoughts...</summary>
+      <p markdown="span">
+        Wow, what a year for Kendrick. I won't really make this about the beef -- though wow, was that the most excited about rap I've been in a while -- but *GNX* really does feel like an album from someone who knows that they have won the rap game. In some ways, *GNX* is the opposite of *Mr. Morale*: it is concise, sonically-focused, and has plenty of club bangers. This characterizes many of the (well-deserved) smash hits. On the other hand, the brash and triumphant lyricism is counter-balanced by the same undertones: the crushing weight of fame, the false idolism it creates, and the pain that has endured through celebrity. These songs were some of my favourites from the album. At the end of the day, this is not Kendrick's magnum opus -- but it is a masterpiece in its own right, and likely the most fun album he's ever made. It's certainly the most fun his audience has had.
+      </p>
+      <p>
+        I also appreciate Kendrick using his victory lap to spotlight up-and-coming names in LA's rap scene. I'm especially excited to see what AZ Chike and Lefty Gunplay have to offer!
+      </p>
+    </details>
+    <p>
+      Faves: <em>wacced out murals; squabble up; luther; hey now; reincarnated; tv off</em>
+    </p>
+  </div>
+</div>
+
+<div class="row" markdown="0">
+  <div class="col-4" markdown="span">
+    ![no hands album cover]({{site.baseurl}}/img/albums/no-hands.jpg)
+  </div>
+  <div class="col-8" markdown="0">
+    <h3 class="no-margin"><em>NO HANDS</em> by Joey Valence &amp; Brae</h3>
+    <p>
+      Undeniably raw and funny with a deep appreciation for the craft of hip-hop.
+    </p>
+    <details>
+      <summary markdown="span">a few more thoughts...</summary>
+      <p markdown="span">
+        This came out of left field for me, but after hearing this I'm regretting not having listened to Joey Valence & Brae earlier. The production is an ode to so many different genres (from their bread-and-butter of 90's throwbacks and punk/rock-inspired rap, to the smoothest of smooth jazz rap in *NO HANDS*, to sprinkles of electronic including some liquid DnB?), but is all united by being plain danceable and fun. The album is also *funny* -- chock full of ridiculous one-liners ("John Cena, the way I'm bing chilling"), mini-skits, and a larger-than-life attitude that permeates through the entire tracklist. Amidst this fun (and chaos) is excellent execution on a retro theme -- and one that can only be done by those who have a deep understanding of the craft (and how to tweak it). I am incredibly, incredibly excited to see what's next for these two!
+      </p>
+    </details>
+    <p>
+      Faves: <em>PACKAPUNCH; NO HANDS; THE BADDEST; OK; WHAT U NEED; JOHN CENA</em>
+    </p>
+  </div>
+</div>
+
+<div class="row" markdown="0">
+  <div class="col-4" markdown="span">
+    ![underdressed at the symphony album cover]({{site.baseurl}}/img/albums/underdressed.jpg)
+  </div>
+  <div class="col-8" markdown="0">
+    <h3 class="no-margin"><em>Underdressed at the Symphony</em> by Faye Webster</h3>
+    <p>
+      An unlikely pair of minimalist songwriting and sonically diverse instrumentation creates something truly emotional.
+    </p>
+    <details>
+      <summary markdown="span">a few more thoughts...</summary>
+      <p>
+        This is an interesting case for me: I'm writing this review almost two years later (sorry to break the fourth wall), and I'm finding it hard to describe exactly why this album was constantly on in my office and at home. There's just something about Faye's soft production and voice that just worked on this album.
+      </p>
+    </details>
+    <p>
+      Faves: <em>Thinking About You; But Not Kiss; He Loves Me Yeah!; Underdressed at the Symphony; Tttttime</em>
+    </p>
+  </div>
+</div>
+
+<div class="row" markdown="0">
+  <div class="col-4" markdown="span">
+    ![when a thought grows wings album cover]({{site.baseurl}}/img/albums/watgw.jpeg)
+  </div>
+  <div class="col-8" markdown="0">
+    <h3 class="no-margin"><em>When a Thought Grows Wings</em> by Luna Li</h3>
+    <p>
+      A masterclass in musical dreamscapes.
+    </p>
+    <details>
+      <summary markdown="span">a few more thoughts...</summary>
+      <p markdown="span">
+        Luna is just excellent. Her instrumentation has so much personality -- which is what made her *jams EP* stand out so much for me -- and the sonic right turn she takes from *Duality* is masterfully done. The soundscape is genuinely beautiful. The keys are delicate, the strings and woodwinds are lush, and Luna's vocals have a nourishing vibe that just envelopes you in the album. The lyrics are tender, fragile, and casually switch between a deep love and the deep pain that comes with love.
+      </p>
+      <p>
+        Quite frankly, I'm finding it hard to really describe this album in words. It's just absolutely gorgeous. I am incredibly excited for Luna is up to next.
+      </p>
+    </details>
+    <p>
+      Faves: <em>Confusion Song; Fantasy; Minnie Says (Would You Be My); Golden Hour; I Imagine; That's Life; I Would Let You</em>
+    </p>
+  </div>
+</div>
+
+
+## Other Albums That I Liked
+
+### Albums Released in 2024
+
+<details>
+<summary markdown="span">expand albums released in 2024</summary>
+
+- *A Dream Is All We Know* by The Lemon Twigs
+- *Alligator Bites Never Heal* by Doechii
+- *AMAMA* by Crumb
+- *american dream* by 21 Savage
+- *Bright Future* by Adrianne Lenker
+- *CHROMAKOPIA* by Tyler, The Creator
+- *COWBOY CARTER* by Beyoncé
+- *Dark Times* by Vince Staples
+- *HIT ME HARD AND SOFT* by Billie Eilish
+- *Hyperdrama* by Justice
+- *I LAY DOWN MY LIFE FOR YOU* by JPEGMAFIA
+- *Imaginal Disk* by Magdalena Bay
+- *In Waves* by Jamie xx
+- *Life Sucks* by Powers Pleasant
+- *MEGAN* by Megan Thee Stallion
+- *MEGAN: ACT II* by Megan Thee Stallion
+- *Mika's Laundry* by Matt Champion
+- *Only God Was Above Us* by Vampire Weekend
+- *Prelude to Ecstasy* by The Last Dinner Party
+- *Quantum Baby* by Tinashe
+- *SCRAPYARD* by Quadeca
+- *SHINBANGUMI* by Ginger Root
+- *Songs About You Specifically* by MICHELLE
+- *Submarine* by The Marías
+- *TIMELESS* by KAYTRANADA
+- *This Could Be Texas* by English Teacher
+- *This Is How Tomorrow Moves* by beabadoobee
+- *TRANSA* by Red Hot Organization
+
+</details>
+
+A few quick highlights &amp; notes:
+
+- I only really started listening to *Imaginal Disk* pretty late into the year. If I had listened to it earlier, it absolutely would have been an AOTY for me. (I'm writing this with hindsight, where it was such a part of my 2025 rotation)
+- *This Is How Tomorrow Moves* was probably my eigth album of the year.
+- This was an *especially* good year for soft indie rock/pop!
+- *Prelude to Ecstasy* was one of the best debut albums I've ever heard. I'm so excited for what's next!
+- I thought many of the mainstream success stories were also quite good - *CHROMAKOPIA*, *COWBOY CARTER*, and *HIT ME HARD AND SOFT* were defining in their own ways
+- even though I enjoyed it, I still found *american dream* to be a bit of a let down - I feel like the entire trap sound is still somewhat stagnant, even with the beef
+- I'm excited to see Doechii take the mainstream by storm!
+
+### EPs Released in 2024
+
+<details>
+<summary markdown="span">expand favourite EPs in 2024</summary>
+
+- *a bit of a mad one* by glaive
+- *Change &amp; Remain* by RUBII
+- *Circles* by Tanukichan
+- *CRAZY* by LE SSERAFIM
+- *Slow Burn* by Baby Rose, BADBADNOTGOOD
+
+</details>
+
+Not much to say here - honestly, no EP knocked my socks off.
+
+### Albums Released Before 2024
+
+<details>
+<summary markdown="span">expand albums released before 2024</summary>
+
+- *Did you know that there's a tunnel under Ocean Blvd* by Lana Del Rey
+- *Dragon New Warm Mountain I Believe In You* by Big Thief
+- *Playing Robots Into Heaven* by James Blake
+- *VOIRE DIRE* by Earl Sweatshirt, The Alchemist
+- *Wallsocket* by underscores
+
+</details>
+
+This is a shorter list than normal, but the absolute standout for me has to be underscores -- I don't know why this didn't click for me earlier, but *Wallsocket* is just awesome.
+
+Outside of that, this was a year of revisiting many softer indie pop/folk/rock sounds.
+
+## Songs of the Year
+
+### Top 42
+
+My "[amperes](https://open.spotify.com/playlist/2cT6Y3KwCvep7JZE6OUMlj?si=afaccadeb99b42ae) for 2024", limited to one song per 2024 album. I've noted the songs *not* coming from a fave album/EP with (*).
+
+<details>
+<summary markdown="span">the top 42 songs of my year!</summary>
+
+- *Akira* by MICHELLE
+- *AMAMA* by Crumb
+- *Any Way* by L'Impératrice, Maggie Rogers (*)
+- *Baddy On The Floor* by Jamiexx, Honey Dijon
+- *Balloon* by Tyler, The Creator, Doechii
+- *Beaches* by beabadoobee
+- *BIG UP* by INJI (*)
+- *Bored* by Laufey (*)
+- *Buttons* by Lyn Lapid (*)
+- *Care* by Hana Vu (*)
+- *CHIHIRO* by Billie Eilish
+- *CRAZY* by LE SSERAFIM
+- *dancinwithsomebawdy* by ericdoa (*)
+- *either on or off the drugs* by JPEGMAFIA
+- *Fantasy* by Luna Li
+- *Forbidden Feelingz* by Nia Archives (*)
+- *Good Luck, Babe!* by Chappell Roan (*)
+- *He Loves Me Yeah!* by Faye Webster
+- *Image* by Magdalena Bay
+- *Jokes On Me* by AUDREY NUNA (*)
+- *Like The End* by James Blake (*)
+- *Lucky* by Erika de Casier (*)
+- *Ma Meilleure Ennemie* by Stromae, Pomme (*)
+- *Nasty* by Tinashe
+- *NISSAN ALTIMA* by Doechii
+- *Not Like Us* by Kendrick Lamar (*)
+- *Nothing Matters* by The Last Dinner Party
+- *OMG* by Suki Waterhouse (*)
+- *One Night/All Night* by Justice, Tame Impala
+- *Only You* by Ginger Root
+- *"Radio"* by Vince Staples
+- *reincarnated* by Kendrick Lamar
+- *Roc Steady* by Megan Thee Stallion, Flo Milli
+- *R&B* by English Teacher
+- *Sadness As A Gift* by Adrianne Lenker
+- *Sexy to Someone* by Clairo
+- *Slow Motion* by Matt Champion, JENNIE
+- *So Sick Of Dreaming* by Maggie Rogers
+- *tamagotchi* by Young Miko (*)
+- *THE BADDEST* by Joey Valence &amp; Brae
+- *Toast* by CLAUDIA (*)
+- *Von dutch* by Charli XCX
+
+</details>
+
+If I had to pick one: *Rush* would probably be my favourite song this year, with *Oh No Darling!*, *From The Start*, *Nachts wach*, and *bad idea right!* trailing close by.
+
+### Other Songs Released in 2024 (favourite albums non-inclusive)
+
+This year, I felt like a particularly sizeable chunk of my favourite songs didn't come from albums!
+
+<details>
+<summary markdown="span">expand my other favourite 2024 songs</summary>
+
+- *Any Way* by L'Impératice, Maggie Rogers
+- *back from the dead* by Lyn Lapid, mxmtoon
+- *Bad Girl* by Wynne, Conductor Williams
+- *Barry* by AG Club
+- *BIG UP* by INJI
+- *Bored* by Laufey
+- *Bread Wine Body Blood* by Ka
+- *Buttons* by Lyn Lapid
+- *Care* by Hana Vu
+- *dancinwithsomebawdy* by ericdoa
+- *Daydreaming* by Chevy, City Girl
+- *DBZ* by Your Old Droog, Method Man, Denzel Curry, Madlib
+- *did i tell u that i miss u* by adore
+- *Dope Sick* by Love Spells, Deb Never, See You Next Year
+- *FINA* by Bad Bunny, Young Miko
+- *Forbidden Feelingz* by Nia Archives
+- *Girl, so confusing* by Charli XCX, Lorde
+- *Good Luck, Babe!* by Chappell Roan
+- *HELLA BOY CRAZY* by Tiffany Day
+- *Hello Miss Johnson* by Jack Harlow
+- *Holy, Holy* by Geordie Greep
+- *HOT ONE* by Denzel Curry, TiaCorine, A$AP Ferg
+- *In The Living Room* by Maggie Rogers
+- *In The Party* by Dev Lemons, Billy Lemos
+- *Junebug* by Raveena, JPEGMAFIA
+- *Jokes On Me* by AUDREY NUNA
+- *laced up* by tsubi club
+- *leavemealone* by Fred again.., Baby Keem
+- *Let's Go Back* by Jungle
+- *Lift You Up* by Jessie Ware, Romy
+- *Like That* by Future, Metro Boomin, Kendrick Lamar
+- *Like The End* by James Blake
+- *Lucky* by Erika de Casier
+- *Ma Meilleure Ennemie* by Stromae, Pomme
+- *meet the grahams* by Kendrick Lamar
+- *Milk Town / Mr. Carter* by Nep
+- *Missing Out* by Maya Hawke
+- *MILLION DOLLAR BABY* by Tommy Richman
+- *Murdergram Deux* by LL COOL J, Eminem
+- *Never Lose Me* by Flo Milli
+- *Not in Love* by Deb Never
+- *Not Like Us* by Kendrick Lamar
+- *OMG* by Suki Waterhouse
+- *On God* by MIKE, Tony Seltzer, Earl Sweatshirt, Tony Shhnow
+- *Parking Lot* by Mustard, Travis Scott
+- *Please Please Please* by Sabrina Carpenter
+- *Runway Pieces At The Last Supper* by Westside Gunn, DJ Drama
+- *Samurai* by Lupe Fiasco
+- *Shift in Behavior* by SWAVAY, James Blake
+- *Snowpath* by Jonah Yano, Clairo
+- *Speed of Light* by Dhruv
+- *Stupid (can't run from the urge)* by underscores
+- *Sunstory* by Kal Banx, Isaiah Rashad
+- *tamagotchi* by Young Miko
+- *THank god 4 me* by ScHoolboy Q
+- *Thought I Was Dead* by A$AP FERG
+- *Toast* by CLAUDIA
+- *Touch* by KATSEYE
+- *Training Season* by Dua Lipa
+- *wanted* by WILLOW, Kamasi Washington
+- *whatcha gotta say* by thũy, Blxst
+- *WHEW LAWD* by redveil
+- *yes, and?* by Ariana Grande
+
+</details>
+
+Thoughts:
+
+- *Nachts wach* is one of my favourite finds! Maybe I should be listening to more German music...
+- ... and in general, I've been enjoying the gradual electronic trend that much of pop, rap, and indie rock has taken!
+- I *loved* Audrey's *Jokes On Me* -- this feels like a perfect execution on this style of music.
+- I couldn't stay away from the rap beef!
+- I'm so incredibly excited for tsubi club to be back :)
+- Young Miko has been on a bit of a run recently. I'm excited to see what she does next!
+
+### Songs Released Before 2024
+
+For a song to qualify here, I listened to it (and added it to a playlist) for the first time this year. These ones tend to be *slightly* more notable, or the list would be a bit too long!
+
+<details>
+<summary markdown="span">expand some the great non-2024 songs I heard</summary>
+
+- *Afraid to Feel* by LF SYSTEM
+- *Airforce blue* by waterbaby
+- *Black Cherri* by Suzi Wu, Zac Carper
+- *Bops* by Coi Leray
+- *Get Get Down* by Paul Johnson
+- *It's A Dream* by Snow Strippers, Lil Uzi Vert
+- *Kick, Push* by Lupe Fiasco
+- *Los Pollos Hermanos* by Knucks
+- *Not My Fault* by Renée Rapp, Megan Thee Stallion
+- *Open My Door* by Alice Phoebe Lou
+- *Poison, Poison* by Renée Rapp
+- *PUNK TACTICS* by Joey Valence & Brae
+- *SHOCK!* by Ayase
+- *violet* by Marianne Ross
+
+</details>
+
+Some quick tidbits:
+
+- *Open My Door* by Alice Phoebe Lou is so powerful. Amazing to see it live!
+- I'm moderately surprised that I missed *Afraid to Feel* and *Bops* when they first came out!
+- *Not My Fault* is included here on a technicality (I listened to it right at the beginning of 2024), but I couldn't not include it -- awesome song.
+
+## Stats et al
+
+### Spotify Wrapped
+
+![2024 wrapped]({{site.baseurl}}/img/2024-wrapped.jpg){: style="max-width: 500px"}
+
+Laufey continues to dominate, and is joined by Clairo &amp; bea on the soft side and Vince + 21 on rap. I suspect 21 continues to be carried by the sheer number of his songs I have in various workout playlists. Clairo dominates my songs - taking spots 1, 4, and 5 - with Laufey and Charli's smash singles taking 2 and 3.
+
+But, as always, I think it's more fun to look at:
+
+### Last.fm
+
+This is [year six of last.fm](https://www.last.fm/user/matthewxwang). I continue to enjoy paying for it!
+
+On artists:
+
+- I listened to 1101 unique artists this year, which is about 500 less than last year (1616). Dang! I must be slacking.
+- The top ten (with position changes) is:
+  1. Laufey (+0)
+  2. Clairo (+134)
+  3. beabadoobee (+47)
+  4. Maggie Rogers (+26)
+  5. Kendrick Lamar (-2)
+  6. Vince Staples (+6)
+  7. Faye Webster (+ >200)
+  8. 21 Savage (+0)
+  9. The Avalanches (-8)
+  10. The Marías (+18)
+- pretty big changes from last year! though, like every single year (how is this possible??), 4 out of the top 10 (Laufey, Kendrick, 21 Savage, and The Avalanches) retain a top ten spot from last year. And, just like last year, two spots are the same (Laufey and 21 Savage). Confusing.
+- many of these top ten artists are motivated by new albums; the only artist who didn't drop something new is The Avalanches.
+- technically, Joey Valence & Brae (28) and English Teacher (48) are my only truly new-in-2024 artists. Though, Faye Webster (7), Big Thief (13), The Lemon Twigs (24), Adrianne Lenker (39), ericdoa (49), and glaive (50) make > 100 jumps for me, so they're newly part of my rotation.
+- at a quick glance, something like ~ 80% of my top 50 released a new project this year. That makes sense though, given just how much new music has come out!
+
+
+On songs:
+
+- The tracks scrobbled clocks in at 20,202, a bit higher than 19491 songs last year! I average 55 scrobbles a day.
+- I listened to 4621 unique songs (quite a bit less than last year's 6492 ).
+- My most listened-to month was October. Spooky!
+- The top ten is actually quite homogenous: it is,
+  - From the Start (#2)
+  - Von dutch (#4)
+  - Locals (Girls like us) (tied, #10)
+  - Eight songs from Charm: Sexy To Someone, Thank You, Add Up My Love, Juna, Second Nature, Nomad, Slow Dance, Terrapin
+- The rest of the top 50 is also somewhat album homogeneous. It includes:
+  - 7 songs from *This Is How Tomorrow Moves*
+  - 6 songs from *Bewitched* + *Goddess* from the deluxe
+  - 6 songs from *Don't Forget Me*
+  - other 2024 songs: *Jokes On Me*, *He Loves Me Yeah!*, *Wanna Quit All The Time*, *Big Up*, *Club classics*, *dancinwithsombawdy*
+  - some 2023 songs: *Not My Fault*, *The Tide*
+  - and some "Matt classics": *Shoota*, *a lot*, *OUTTA MY MIND*, *Alright*, *ORANGE SODA*, *Walkin*
+  - with *Walkman* by Bad Bad Hats as an interesting odd one out!
+- Compared to previous years, these songs are much, much newer - *Alright* is the "oldest" song in the top 50, which feels absurd!
+
+On albums:
+
+- *2210* unique albums - much less than *3196* from last year.
+- My top ten is:
+  1. *Bewitched* by Laufey (again!)
+  2. *This Is How Tomorrow Moves* by beabadoobee
+  3. *Charm* by Clairo
+  4. *LOUIE* by Kenny Beats
+  5. *Don't Forget Me* by Maggie Rogers
+  6. *Underdressed at the Symphony* by Faye Webster
+  7. *Dragon New Warm Mountain I Believe in You* by Big Thief
+  8. *GNX* by Kendrick Lamar
+  9. *Since I Left You* by The Avalanches
+  10. *Donuts* by J Dilla
+- the majority of these albums are new this year!
+- out of the top 50: quite a bit more from 2024 than normal (*Dark Times*, *BRAT*, *Cowboy Carter*, *Timeless*, *NO HANDS*, *Submarine*, *I LAY DOWN MY LIFE FOR YOU*, *Alligator Bites Never Heal*, *american dream*, *WE DON'T TRUST YOU*, *Ultra 85*, *When a Thought grows Wings*, *Bright Future*, *MEGAN: ACT II*, *SHINBANGUMI*, *This Could Be Texas*)
+
+## 2023 Wishlists and Predictions
+
+(I'm skipping 2025 predictions since I'm writing this after 2025)
+
+For my rap predictions, I did awful. LOL.
+
+> Almost certain: Drake racks up another Billboard No. 1 feature
+
+Well, I was absolutely not expecting the beef to blow up like it did. So, this actually ... didn't happen. Wild!
+
+> Pretty likely: Rogét Chahayed racks up at least two Billboard No. 1 producer credits (maybe one from Jack Harlow's new album?)
+
+Okay, I definitely overrated how popular Jack Harlow would be. He got one off of *Apt* (which absolutely blew up), but wasn't particularly close with his other best shots (perhaps *GIRLS* by LAROI?).
+
+> Likely: J. Cole does release *The Fall Off* with an absolutely dominant lead single
+
+:( We got grippy instead.
+
+> 50/50: The Hillbillies album drops. Right? RIGHT??
+
+Nope :(
+
+> Unlikely: we see midwxst or glaive-like alt-rap enter the mainstream more, in part thanks to a big artist (Drake?) biting the vibe.
+
+Okay, this one actually kind of did happen, especially with Yeat really blowing up. Though, I wouldn't say this is *exactly* like midwxst or glaive. It is also interesting seeing Kanye bite some of this style (as much as I don't associate with Kanye anymore).
+
+> Pretty unlikely: next year's XXL class has the same magic as [the 2016 cypher](https://www.youtube.com/watch?v=U_IbIMUbh-k)
+
+LOL, nope.
+
+> Moonshot: Kendrick drops a surprise album that affects the 2024 election in some way
+
+Okay, this one is actually interesting: he did drop a surprise album, and while I wouldn't say it affected the 2024 election, the rap beef *did* have a much larger impact on the public than I think anybody could've imagined - including calling out people in power. So, I think this one was actually quite close!
+
+I think I actually did quite good for pop!
+
+> Almost certain: Jack Antonoff is still around ... scheming..
+
+Scheme he did! Huge congratulations on this three-peat for producer of the year. Funny that he had two competing AOTY noms (Midnights and new Lana)! And, he was a big part of Sabrina Carpenter's dominance. My biggest surprise was seeing him get involved with the Drake beef (and his subsequent deep involvement with GNX).
+
+Bleachers also dropped a new album too!
+
+> Pretty likely: another solo kpop artist from a former boy band drops a massively-successful charting song
+
+Hm, I actually don't think this happened (oops).
+
+> Likely: we get a main pop crossover with Sexxy Red à la Boys a liar Pt. 2 and/or Karma
+
+I once again blame Drake for this one. I wouldn't necessarily count *Sticky* as being "correct" here, though it did enter the zeitgeist.
+
+> 50/50: we get another multi-week chart topping pop-country album (Kacey Musgraves hasn't dropped in a bit...)
+
+Wow, I really undershot this one. Didn't expect Morgan Wallen, Shaboozey, etc. to be this popular.
+
+> Unlikely: we get a successful pop supergroup/duo (think Silk Sonic, LSD, or Boygenius). (I liked this from last year)
+
+Unless you count Y$ (bleh) the answer to this one is no.
+
+> Pretty unlikely: blues makes a chart revival similar to vocal jazz and Laufey
+
+Let's go with no on this one?
+
+> Moonshot: once again, Kero Kero Bonito enters the mainstream with their next album, and Ed Sheeran brings them on to a song that also features 2 Chainz for some reason?
+
+2025 is the year!
+
+## Closing (and random) Thoughts
+
+I really wished that I didn't put this off until the end of 2026. I've definitely missed some of my thoughts, and also have some 2025+ bias (e.g. Mag Bay was a *huge* part of my 2025, which probably did influence my interpretation of how I felt about them in 2024).
+
+I've skipped my typical "disappointments" section, but I continue to be a bit sad about the state of mainstream rap. While the beef had a huge cultural impact, I don't think it actually renewed much interest in the genre. I'd love to be proved wrong!
+
+Overall, not too many new folks recommending music. Thanks to those who have continued to define my taste (I'll have to immortalize that sometime soon)!
+
+Here's another late year-in-review playlist - which requires the song to have *come out* in 2024 (so, different from Wrapped, etc.).
+
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6yWMJ2fyPB5PsOxpPZrieA?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+Until next time!
