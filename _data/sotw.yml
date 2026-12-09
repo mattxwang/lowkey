@@ -3638,3 +3638,19 @@
   genre: "rap"
   year: 2026
   blurb: Jorja absolutely smashes her feature, Skepta has some cheeky one-liners (I love "I don't really care if you cry, I'm so Uzi"), and Cench stays on beat.
+- title: "Molecular Gastronomy"
+  artists:
+    - "Silica Gel"
+  album: "Ballad of You"
+  album_art: "ballad-of-you.jpg"
+  genre: "indie rock"
+  year: 2026
+  blurb: This earworm is definitely quirky. Thanks to Emmy for the rec!
+- title: "Sin Triangle"
+  artists:
+    - "Sidney Gish"
+  album: "No Dogs Allowed"
+  album_art: "no-dogs-allowed.jpg"
+  genre: "indie pop"
+  year: 2017
+  blurb: Something so fun about the intonation on this chorus.
